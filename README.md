@@ -1,6 +1,6 @@
 # TheAgentHealth website
 
-Source for **https://theagenthealth.github.io/**. A responsive, accessible static project website built with HTML, CSS, and a small clipboard helper. No build system, external fonts, analytics, or runtime dependencies.
+Source for **https://theagenthealth.github.io/**. A responsive, accessible static project website built with HTML, CSS, and lightweight JavaScript helpers. No build system, external fonts, analytics, or runtime dependencies.
 
 ## Local preview
 
@@ -45,6 +45,16 @@ Historical Phase 16–23 alignment and v0.14.0–v0.22.0 release/verification pa
 retain their original scope.
 When syncing a new release, update the landing page's release and registry links too.
 
+## Download counter
+
+The homepage loads the same cumulative AgentHealth total as the portfolio: PyPI
+via Pepy, npm since October 13, 2026 through yesterday UTC, and Docker Hub pulls
+via Shields (Docker Hub does not support browser CORS). Counts load on each page
+visit and may be rounded or cached by the providers. If a request fails or times
+out after seven seconds, the counter uses the portfolio's fallback values and
+shows **Estimated** instead of **Live**. Update those fallbacks in
+`site/downloads.js` alongside the portfolio when refreshing the baseline.
+
 ## Validation
 
 Pull requests regenerate and validate the site before merge. Publishing remains
@@ -54,6 +64,7 @@ create another software release.
 ```sh
 python3 scripts/validate.py
 node --check site/script.js
+node --check site/downloads.js
 ```
 
 Licensed under Apache 2.0.
