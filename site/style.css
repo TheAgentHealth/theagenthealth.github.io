@@ -133,3 +133,9 @@ body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opa
 .doc-card h3{font-size:14px;margin:0 0 6px;color:var(--text)}
 .doc-card p{font-size:12px;color:var(--muted);margin:0}
 @media(max-width:900px){.doc-shell{grid-template-columns:1fr;gap:28px}.doc-sidebar{position:static;flex-direction:row;flex-wrap:wrap;gap:18px}.doc-sidebar nav{flex-direction:row;flex-wrap:wrap}.doc-cards{grid-template-columns:1fr}}
+
+/* Cumulative registry downloads in the homepage hero. */
+.hero-downloads{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px;margin:24px 0 0;font-size:11px;color:var(--muted)}
+.hero-downloads strong{color:var(--green);font:500 20px ui-monospace,SFMono-Regular,Consolas,monospace;font-variant-numeric:tabular-nums}
+.download-status{padding:2px 7px;border:1px solid var(--line);border-radius:999px;font-size:10px}
+.hero-downloads[data-state="live"] .download-status{color:var(--green);border-color:var(--green)}

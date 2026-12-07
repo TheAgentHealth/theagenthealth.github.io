@@ -25,4 +25,5 @@ jobs:
           python3 scripts/build_docs.py _agenthealth
           python3 scripts/validate.py
           node --check site/script.js
+          node --check site/downloads.js
           git diff --check
